@@ -14,6 +14,6 @@ Welcome to the UniLib wiki! UniLib is the Universal Library for Rising World plu
 It is a modular library that is supposed to be used as embedded library (packed inside plugin jar).
 
 ### Wiki Contents:
-- [Adding Modules](AddingModules.md)
+- [Adding Modules](AddingModules)
 - Database Utils Module
 - Config Utils Module
