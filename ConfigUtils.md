@@ -5,7 +5,7 @@ module name: unilib-config-utils
 This module can create simple configs in .conf format. Configs can store different primitives and serialiseable objects. They also can contain
 comments for each entry.
 
-### Config Example
+## Config Example
 
 Here is an example of config for [Advanced Status](https://github.com/paulevsGitch/AdvancedStatusPlugin) plugin:
 
@@ -39,7 +39,7 @@ boolean useCustomIcons = config.getBool("useCustomIcons");
 int sidesOffset = config.getInt("sidesOffset");
 ```
 
-### Config Serializable
+## Config Serializable
 
 `ConfigSerializable` is a custom interface that allows to store object in the config (serialize) and restore its value back (deserialize).
 It can be used to store enums or custom classes inside config, you just need to implement this interface for class or enum.

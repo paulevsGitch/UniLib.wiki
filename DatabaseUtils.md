@@ -6,7 +6,7 @@ Database Utils is a module focused on database management.
 Different database operations were implemented as builders (from database creation up to requests for insers), this should make code easier to read and write.
 All builders use single mutable instance and should have good perfomance.
 
-### Data Handlers
+## Data Handlers
 
 Data handlers are special classes that store tables of database (or several databases) and manage
 requests to these tables.
@@ -51,7 +51,7 @@ ResultSet result = storage.query("objectData", "position", position); // Get obj
 Quaternion rotation2 = DataConvertor.getQuaternion(result, "rotation"); // Get stored object rotation
 ```
 
-### Tables
+## Tables
 
 `DataTable` is a class that stores information about table structure and can request its updates. While `DataHandler` contains information about multiple tables (the whole database or several databases) this
 class operates with only one table in one database. It can be created with `DataTableBuilder`:
@@ -64,7 +64,7 @@ Tables and Handlers have identical methosds to operate data, the only difference
 
 It is suggested to use `DataHandler` to build data managment system instead of manually creating separate tables.
 
-### Data Convertor
+## Data Convertor
 
 `DataConvertor` is a simple class that allows to convert different complex data types like Vectors or Quaternions into binary data and return them back into normal state.
 It is used as utility class to make storage of these objects optimal. Tables and Handlers will transform objects automatically, you can just send these objects as
