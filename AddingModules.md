@@ -4,7 +4,7 @@ UniLib has modular structure, this means that its functionality is separated int
 smaller subprojects. If you don't need the whole library functionality for your plugin
 you can just select modules that you need.
 
-## Available Modules:
+## Available Modules
 
 1. **unilib-database-utils**
 	- Database management module
@@ -19,7 +19,7 @@ you can just select modules that you need.
 	- Store primitives and custom classes
 	- Comment any entry with as many comments as needed
 
-## How To Add Modules:
+## How To Add Modules
 
 ### For Gradle
 
@@ -76,6 +76,18 @@ jar {
 I'm not completely sure how to add it with Maven, but most likely that module can be added
 like this:
 
+1. Add JitPack repository:
+
+```xml
+<repositories>
+	<repository>
+		<id>jitpack.io</id>
+		<url>https://jitpack.io</url>
+	</repository>
+</repositories>
+```
+
+2. Add specified module dependency:
 ```xml
 <dependency> 
 	<groupId>com.github.paulevsGitch.UniLib</groupId> 
