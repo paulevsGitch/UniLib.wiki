@@ -15,5 +15,5 @@ It is a modular library that is supposed to be used as embedded library (packed 
 
 ### Wiki Contents:
 - [Adding Modules](AddingModules)
-- Database Utils Module
+- [Database Utils Module](DatabaseUtils)
 - Config Utils Module
