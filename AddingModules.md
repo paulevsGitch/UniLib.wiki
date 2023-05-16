@@ -18,6 +18,10 @@ you can just select modules that you need.
 	- Create simple configs in .conf format (in plugin folder)
 	- Store primitives and custom classes
 	- Comment any entry with as many comments as needed
+3. **unilib-terrain-materials**
+    - Terrain Material data storage module
+    - Contains all terrain materials as constants with IDs, names and average colors
+    - Have additional methods to get terrain by ID/name or get grass by length
 
 ## How To Add Modules
 
